@@ -1,4 +1,4 @@
-Here, you can find all of the forwards and natives provided by the ***Fake Particle System***. To make use of these, your plugin must `#include <tftrophies>`.
+Here, you can find all of the forwards and natives provided by the TF2 Trophies System. To make use of these, your plugin must `#include <tftrophies>`.
 
 # Natives
 ### *TFTrophies_GetArgI*
